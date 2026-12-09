@@ -4,7 +4,7 @@ copyright:
 
   years: 2019, 2026
 
-lastupdated: "2026-10-06"
+lastupdated: "2026-12-09"
 
 keywords: release notes, what's new in VMware Solutions, what is new, new features, VMware Solutions release notes, VMware Solutions
 
@@ -27,7 +27,25 @@ Use these release notes to learn about updates to {{site.data.keyword.vmwaresolu
 ## 2026
 {: #year-2026}
 
+### 9 December 2026
+{: #vmwaresolutions-dec0926}
+{: release-note}
 
+BOM updates for {{site.data.keyword.vcf-classic-short}}
+:   The following updates are applied to newly deployed {{site.data.keyword.vcf-classic}} instances, clusters, and hosts:
+
+   * VMware vCenter Server® Appliance 7.0 Update 3x (build 25606036)
+   * VMware vSphere ESXi™
+      * 8.0 Update 3k (build 25595708)
+      * 7.0 Update 3x (build 25626446)
+
+Add-on services upgrades
+:   The following service versions are available for deployment:
+
+   * Caveonix RiskForesight™ v5.2.10
+   * F5® BIG-IP® v21.1.0.3
+   * FortiGate® Virtual Appliance v8.0.0
+   * Juniper® vSRX v3.0 (25.4R1)
 
 ### 06 October 2026
 {: #vmwaresolutions-oct0626}
